@@ -2,7 +2,7 @@ name: Label Issues
 on:
   issues:
     types:
-      - reopend
+      - reopened
       - opened
 jobs:
   label_issues:
@@ -13,5 +13,5 @@ jobs:
       - name: Label Issues
         uses: andymckay/labeler@master
         with:
-          add-lables: "New"
+          add-labels: "New"
           repo-token: ${{ secrets.GITHUB_TOKEN }}
