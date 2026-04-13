@@ -9,7 +9,7 @@
 			"installBicep": true,
 			"version": "latest"
 		},
-		"ghcr.io/devcontainers/features/powershell:1": {
+		"ghcr.io/devcontainers/features/powershell:2": {
 			"version": "7.4"
 		},
 		"ghcr.io/rchaganti/vsc-devcontainer-features/azurebicep:1": {}
